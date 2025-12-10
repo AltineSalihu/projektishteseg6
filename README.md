@@ -1,2 +1,2 @@
 # projektishteseg6
-#test
+#test https://github.com/AltineSalihu/projektishteseg6.git
